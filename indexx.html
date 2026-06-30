@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ملئ الاستبيان</title>
+
+<link rel="icon" type="image/png" href="./image/kaaba.png">
+
+<link rel="stylesheet" href="./css/ss.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+<div class="form-full">
+<form id="bookingForm" enctype="multipart/form-data">
+<h1>ملئ البيانات الخاصة بك</h1>
+
+
+
+<!-- الاسم -->
+<div class="name">
+<h2>الاسم بالكامل :</h2>
+<input type="text" id="name" name="name" class="input-field-2" required>
+</div>
+
+<div class="row">
+
+<!-- الرقم القومي -->
+<div class="name">
+<h2>الرقم القومي :</h2>
+<input 
+type="text"
+id="nationalId"
+name="nationalId"
+class="input-field"
+maxlength="14"
+placeholder="مثال: 30305251234567"
+inputmode="numeric"
+required
+>
+</div>
+
+<!-- الهاتف -->
+<div class="name">
+<h2>رقم الهاتف :</h2>
+<input type="tel" id="phone" name="phone" class="input-field" maxlength="11" placeholder="01*********" required>
+</div>
+
+</div>
+
+
+<div class="row">
+<!-- الرقم الوظيفي -->
+<div class="name">
+<h2>الرقم الوظيفي :</h2>
+
+<input 
+type="text"
+id="jobNumber"
+name="jobNumber"
+class="input-field"
+placeholder="ادخل الرقم الوظيفي"
+required
+>
+
+
+
+</div>
+
+<!-- الإدارة التي يعمل بها -->
+<div class="name">
+
+<h2>الإدارة التي يعمل بها :</h2>
+
+<input 
+type="text"
+id="department"
+name="department"
+class="input-field-3"
+placeholder="مثال: إدارة الحسابات"
+required
+>
+
+</div>
+</div>
+
+
+<!-- تاريخ الطلب -->
+<div class="name">
+
+<h2>تاريخ الطلب :</h2>
+
+<input 
+type="date"
+id="requestDate"
+name="requestDate"
+class="input-field-8"
+required
+>
+
+</div>
+
+
+<!-- نوع الطلب -->
+<div class="checkbox-section">
+
+    <h2>نوع الطلب :</h2>
+
+    <div class="checkbox-grid">
+
+        <!-- عمود الطلبات -->
+        <div class="checkbox-column">
+            <h3>الطلبات</h3>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب صرف مدخرات">
+                صرف مدخرات
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب صرف ادخار ذهبي">
+                ادخار ذهبي
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب صرف قرض حسن">
+                قرض حسن
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب صرف قرض حج">
+                قرض حج
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب صرف قرض إنجاب">
+                قرض إنجاب
+            </label>
+
+               <label>
+                <input type="checkbox" name="طلبات" value="طلب تعديل الخصم الشهري من الحوافز">
+                تعديل خصم الحوافز
+            </label>
+
+ <label>
+                <input type="checkbox" name="طلبات" value="طلب تعديل الخصم الشهري من الراتب">
+                تعديل خصم الراتب
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب صرف قرض ثانوية عامة">
+                ثانوية عامة
+            </label>
+        </div>
+
+        <!-- عمود الاستعلامات -->
+        <div class="checkbox-column">
+            <h3>الاستعلامات</h3>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب استعلام عن مديونية">
+                مديونية
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب استعلام عن المدخرات">
+                المدخرات
+            </label>
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب استعلام عن الخصومات الشهرية">
+                الخصومات الشهرية
+            </label>
+
+           
+
+         
+
+            <label>
+                <input type="checkbox" name="طلبات" value="طلب الاستعلام عن اشتراك معاش">
+                اشتراك معاش
+            </label>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- تنبيه + جهات التواصل -->
+<div class="board-contact">
+
+    <p class="board-note">
+        لطلب أية قروض بخلاف القروض المقررة أعلاه يتم التواصل مع مجلس الإدارة عبر الأرقام التالية
+    </p>
+
+    <div class="board-grid">
+
+        <!-- رئيس المجلس -->
+        <a href="https://wa.me/201100089465" target="_blank" class="board-card">
+            <h4>رئيس مجلس الإدارة</h4>
+            <p class="name">محاسب / ياسر السعيد سالم</p>
+            <span class="phone">01100089465</span>
+        </a>
+
+        <!-- نائب الرئيس -->
+        <a href="https://wa.me/201062351460" target="_blank" class="board-card">
+            <h4>نائب رئيس المجلس</h4>
+            <p class="name">أ / عادل سعيد غنيمي</p>
+            <span class="phone">01062351460</span>
+        </a>
+
+        <!-- الأمين العام -->
+        <a href="https://wa.me/201097737795" target="_blank" class="board-card">
+            <h4>الأمين العام</h4>
+            <p class="name">محاسب / ايهاب ابراهيم عيسي</p>
+            <span class="phone">01097737795</span>
+        </a>
+
+    </div>
+
+</div>
+</div>
+
+<!-- زر الإرسال -->
+ <!-- زر الإرسال -->
+
+<div class="buttons-box">
+
+    <button
+        type="submit"
+        class="btn"
+        id="submitBtn">
+        <i class="fa-solid fa-paper-plane"></i>
+        إرسال الطلب
+    </button>
+
+    <a href="index.html" class="back-btn">
+        <i class="fa-solid fa-arrow-right"></i>
+        الصفحة الرئيسية
+    </a>
+
+</div>
+
+</form>
+
+</div>
+</div>
+<!-- الفورم ينتهي هنا -->
+
+
+<script src="./js/index.js"></script>
+</body>
+</html>

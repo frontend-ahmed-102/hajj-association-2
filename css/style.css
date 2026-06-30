@@ -1,0 +1,768 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+header{
+    position: relative;
+    background-image: url("../image/نننن.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    
+    height: auto;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.331);
+
+    z-index: 1;
+}
+
+.container{
+    position: relative;
+    z-index: 2;
+}
+
+.container{
+    width: 100%;
+    padding: 45px 40px;
+     position: relative;
+    z-index: 2;
+}
+
+
+
+.main-header{
+    display: flex;
+    align-items: center;
+    
+}
+ 
+
+
+
+
+   
+   .icon{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.icon img{
+     width:100px;
+    height:100px;
+    margin-right: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow:
+0 0 10px rgba(212,175,55,.4),
+0 0 25px rgba(212,175,55,.3),
+0 0 45px rgba(212,175,55,.2);
+}
+
+.logo-text h2{
+    font-size: 28px;
+    line-height: 1.6;
+    color: white;
+    font-weight: 900;
+}
+
+.logo-text p{
+    color: #d4af37;
+    font-size: 18px;
+    margin-top: 4px;
+    font-weight: 800;
+}
+
+
+
+
+
+
+
+.main-tittle{
+    margin-top: 90px;
+    max-width: 650px;
+    margin-right: 40px;
+     text-align: right;
+}
+
+.main-tittle h1{
+    color: white;
+    font-size: 40px;
+    line-height: 1.20;
+    font-weight: 800;
+       text-shadow:
+    0 0 10px rgba(0,0,0,.8),
+    0 0 20px rgba(0,0,0,.8),
+    0 0 40px rgba(0,0,0,.7),
+    0 0 80px rgba(0,0,0,.6);
+}
+
+
+
+.main-tittle p,
+.logo-text h2,
+.logo-text p{
+    text-shadow:
+    2px 2px 6px rgba(0,0,0,.9);
+}
+
+.main-tittle h1 span{
+    color: #d4a63a;
+    
+}
+
+.main-tittle p{
+    color: white;
+    font-size: 20px;
+    line-height: 2;
+    margin-top: 20px;
+    font-weight: 300;
+}
+
+
+.my-contact{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin-top: 40px;
+    margin-right: 40px;
+}
+
+.btn-contact{
+    height: 50px;
+    padding: 0 30px;
+
+    border-radius: 15px;
+   border: none;
+outline: none;
+background: transparent;
+cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: 400;
+
+    transition: 0.3s ease;
+}
+
+.btn-contact i{
+    color: #d4a63a;
+}
+
+/* الزر الذهبي */
+
+.gold-btn{
+    background: #d4a63a;
+    color: rgb(0, 0, 0);
+   
+}
+
+.gold-btn:hover{
+    transform: translateY(-4px);
+    background: #f2f1f1;
+}
+
+.bank-btn{
+    background: #d4a63a;
+    color: #000000;
+    text-decoration: none;
+}
+
+.bank-btn i{
+    color: #000000;
+}
+
+.bank-btn:hover{
+    transform: translateY(-3px);
+    background-color: #f2f1f1;
+}
+
+/* الزر الأسود */
+
+.dark-btn{
+    border: 2px solid #d4a63a;
+    color: white;
+    
+
+   
+}
+
+.dark-btn:hover{
+    transform: translateY(-4px);
+
+    background: rgba(255,255,255,0.12);
+}
+
+/* الايقونة */
+
+.dark-btn i{
+    font-size: 18px;
+}
+
+.social-popup{
+    position: fixed;
+
+    top: 0;
+    right: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0,0,0,0.45);
+
+    backdrop-filter: blur(12px);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.4s;
+
+    z-index: 9999;
+}
+
+/* فتح البوب اب */
+
+.social-popup.active{
+    opacity: 1;
+    visibility: visible;
+}
+
+/* الصندوق */
+
+/* الصندوق */
+
+.popup-box{
+    width: 500px;
+    max-width: 90%;
+
+    background: rgba(20,20,20,.92);
+
+    border: 1px solid rgba(212,166,58,.25);
+
+    border-radius: 22px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 0 20px rgba(0,0,0,.4),
+        0 0 30px rgba(212,166,58,.12);
+}
+
+/* العنوان */
+
+.popup-box h2{
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* الروابط */
+
+.social-links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-card{
+    width: 100%;
+
+    min-height: 55px;
+
+    padding: 50px 16px;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid rgba(212,166,58,.18);
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex-direction: row-reverse;
+
+    gap: 15px;
+
+    text-decoration: none;
+
+    color: white;
+
+    transition: all .3s ease;
+}
+
+.contact-card:hover{
+    transform: translateY(-3px);
+
+    background: rgba(212,166,58,.15);
+
+    border-color: #d4a63a;
+
+    box-shadow: 0 0 12px rgba(212,166,58,.25);
+}
+
+.contact-card i{
+    font-size: 22px;
+    color: #25D366;
+}
+
+.contact-card span{
+    font-size: 15px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.fa-facebook-f{
+    color: #1877f2 !important;
+}
+
+/* زر القفل */
+
+.close-popup{
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+
+    color: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+}
+
+.bank-popup{
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,.6);
+
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .3s;
+
+    z-index: 9999;
+}
+
+.bank-popup.active{
+    opacity: 1;
+    visibility: visible;
+}
+
+.bank-box{
+    width: 450px;
+    max-width: 90%;
+
+    background: rgba(20,20,20,.9);
+
+    border: 1px solid rgba(212,166,58,.3);
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    color: white;
+
+    position: relative;
+
+    text-align: center;
+}
+
+.bank-box h2{
+    color: #d4a63a;
+    margin-bottom: 20px;
+}
+
+.bank-info p{
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.copy-btn{
+    margin-top: 20px;
+
+    background: #d4a63a;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-family: Cairo;
+}
+
+.close-bank{
+    position: absolute;
+
+    top: 15px;
+    right: 20px;
+
+    font-size: 24px;
+
+    cursor: pointer;
+}
+
+
+
+
+.feature{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+     justify-content: flex-start;
+    margin-top: 90px;
+
+    flex-wrap: wrap;
+}
+.card{
+    background: rgba(0,0,0,.35);
+    backdrop-filter: blur(8px);
+
+    padding: 15px;
+    border-radius: 15px;
+
+    border: 1px solid rgba(212,166,58,.2);
+}
+
+.icons{
+    width: 58px;
+    height: 58px;
+
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  
+
+    
+
+     
+}
+
+.icons img{
+    width: 30px;
+}
+
+  
+.services-btn{
+    background: linear-gradient(135deg,#d4af37,#f5d76e);
+    color: #111;
+    font-weight: 700;
+    text-decoration: none;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    transition: .3s ease;
+}
+
+.services-btn:hover{
+    background: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(212,175,55,.3);
+}
+
+.card p{
+    color: white;
+    
+    font-size: 16px;
+    
+}
+
+.divider{
+    width: 3px;
+    height: 80px;
+    
+    
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(189, 163, 18, 0.86),
+        transparent
+    );
+}
+
+
+.blur-reveal{
+    opacity: 0;
+
+    filter: blur(15px);
+
+    transform: translateY(40px) scale(0.97);
+
+    animation: blurReveal 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* تأخير لكل عنصر */
+
+.my-contact{
+    animation-delay: 0.4s;
+}
+
+.feature{
+    animation-delay: 0.8s;
+}
+
+/* الانيمشن */
+
+@keyframes blurReveal{
+
+    0%{
+        opacity: 0;
+
+        filter: blur(15px);
+
+        transform: translateY(40px) scale(0.97);
+    }
+
+    100%{
+        opacity: 1;
+
+        filter: blur(0);
+
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+.social-links{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact-card{
+    width: 100%;
+     min-height: auto;
+    padding: 12px 15px;
+
+   
+
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 12px;
+    transition: all .5s ease;
+}
+
+.contact-card:hover{
+    transform: translateY(-4px);
+
+    background: rgba(212,166,58,.15);
+
+    border-color: #d4a63a;
+
+    box-shadow: 0 0 15px rgba(212,166,58,.3);
+}
+
+.contact-card i{
+     font-size: 24px;
+}
+
+.contact-card span{
+    font-size: 15px;
+}
+
+.contact-card:hover{
+
+    transform: translateY(-6px);
+
+    background: rgba(212,166,58,0.2);
+
+    border-color: #d4a63a;
+}
+
+.contact-card i{
+
+    font-size: 34px;
+
+    color: #25D366;
+}
+
+.contact-card span{
+
+    text-align: center;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    font-weight: 600;
+}
+
+
+/* موبايل */
+
+/* =========================
+   Responsive Mobile Only
+========================= */
+
+@media (min-width: 1400px){
+    .container{
+        max-width: 1300px;
+        margin: auto;
+    }
+
+    .main-tittle h1{
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 1200px){
+
+    .main-tittle h1{
+        font-size: 36px;
+    }
+
+    .feature{
+        justify-content: center;
+    }
+
+    .my-contact{
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 992px){
+
+    .container{
+        padding: 30px 20px;
+    }
+
+    .main-tittle{
+        max-width: 100%;
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .my-contact{
+        justify-content: center;
+    }
+
+    .icon img{
+        width: 140px;
+        height: 140px;
+    }
+}
+
+
+@media (max-width:768px){
+
+    .icon{
+        flex-direction: row;
+        justify-content: center;
+        text-align: right;
+        gap: 10px;
+    }
+
+    .icon img{
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo-text h2{
+        font-size: 18px;
+    }
+
+    .logo-text p{
+        font-size: 13px;
+    }
+
+      .main-tittle{
+        margin-top: 25px;
+    }
+
+    .my-contact{
+        margin-top: 25px;
+    }
+
+    .feature{
+        margin-top: 35px;
+    }
+
+    .feature{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .main-tittle{
+    max-width: 100%;
+}
+
+.btn-contact{
+    max-width: 100%;
+}
+
+}
+
+
+@media (max-width: 480px){
+
+      .icon img{
+        width: 70px;
+        height: 70px;
+        margin-right: 0;
+    }
+
+    .main-tittle h1{
+        font-size: 22px;
+    }
+
+    .main-tittle p{
+        font-size: 14px;
+    }
+
+    .popup-box{
+        width: 95%;
+        padding: 15px;
+    }
+}
